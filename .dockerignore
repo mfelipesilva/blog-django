@@ -22,3 +22,6 @@ logs
 stats
 Dockerfile
 __localcode/
+venv_blog/
+.venv/
+venv/
